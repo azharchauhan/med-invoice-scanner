@@ -11,7 +11,7 @@ st.write("Upload a bill to extract data into Google Sheets format.")
 
 # Configure Gemini AI
 # Replace 'YOUR_API_KEY' with your actual key
-os_api_key = st.sidebar.text_input("Enter Google API Key", type="password")
+os_api_key = st.secrets["GEMINI_API_KEY"]
 
 if os_api_key:
     genai.configure(api_key=os_api_key)
